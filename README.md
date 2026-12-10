@@ -34,3 +34,11 @@ I build websites and products from Lorient, Brittany (France).
 [![benoiteveillard.com](https://img.shields.io/badge/benoiteveillard.com-000000?style=flat)](https://benoiteveillard.com)
 [![justa.fr](https://img.shields.io/badge/justa.fr-000000?style=flat)](https://www.justa.fr)
 [![coloriboo.com](https://img.shields.io/badge/coloriboo.com-000000?style=flat)](https://coloriboo.com)
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benoiteveillard/benoiteveillard/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/benoiteveillard/benoiteveillard/output/github-snake.svg">
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/benoiteveillard/benoiteveillard/output/github-snake.svg">
+</picture>
