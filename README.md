@@ -1,16 +1,36 @@
-## Hi there 👋
+### Hi, I'm Benoît
 
-<!--
-**benoiteveillard/benoiteveillard** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build websites and products from Lorient, Brittany (France).
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I do**
+
+- Founder of [Justa](https://www.justa.fr), a Webflow Premium Partner agency: 130+ clients, 150+ projects shipped
+- Webflow instructor at Le Wagon
+- Contributor to Réacteur, the SEO blog by Abondance
+- Previously: data consulting at Converteo (CAC 40 clients), then Skello
+
+<br>
+
+**Currently building**
+
+- [Coloriboo](https://coloriboo.com): AI that turns photos into coloring pages, to print or as real printed books
+- [Justa](https://www.justa.fr): websites for ambitious teams, on Webflow
+
+<br>
+
+**Stack**
+
+[![Stack](https://skillicons.dev/icons?i=webflow,html,css,js,astro,cloudflare,workers,vercel,figma)](https://skillicons.dev)
+
+<sub>Cloudflare: Workers, D1, R2</sub>
+
+<br>
+
+**Contact**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat)](https://www.linkedin.com/in/benoiteveillard/)
+[![benoiteveillard.com](https://img.shields.io/badge/benoiteveillard.com-000000?style=flat)](https://benoiteveillard.com)
+[![justa.fr](https://img.shields.io/badge/justa.fr-000000?style=flat)](https://www.justa.fr)
+[![coloriboo.com](https://img.shields.io/badge/coloriboo.com-000000?style=flat)](https://coloriboo.com)
