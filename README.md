@@ -16,7 +16,7 @@ I build websites and products from Lorient, Brittany (France).
 **Currently building**
 
 - [Coloriboo](https://coloriboo.com): AI that turns photos into coloring pages, to print or as real printed books
-- [Justa](https://www.justa.fr): websites for ambitious teams, on Webflow
+- [Justa](https://www.justa.fr): websites for ambitious teams
 
 <br>
 
