@@ -22,7 +22,7 @@ I build websites and products from Lorient, Brittany (France).
 
 **Stack**
 
-[![Stack](https://skillicons.dev/icons?i=webflow,html,css,js,astro,cloudflare,workers,vercel,figma)](https://skillicons.dev)
+<img src="assets/stack.svg" alt="HTML, CSS, JavaScript, Astro, Nuxt, Cloudflare, Cloudflare Workers, Vercel, Anthropic, Orca" height="48">
 
 <sub>Cloudflare: Workers, D1, R2</sub>
 
